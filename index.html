@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaluasi IPAS Kelas 3 - Metamorfosis Hewan</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div>
+        <span class="hero-badge">Kurikulum Merdeka • IPAS Kelas 3 SD (Fase B)</span>
+        <h1>Evaluasi: Metamorfosis Hewan</h1>
+        <p>Mengenal siklus hidup makhluk hidup, metamorfosis sempurna, tidak sempurna, dan hewan tanpa metamorfosis.</p>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-pill">
+          <strong>20</strong>
+          <span>Pilihan Ganda</span>
+        </div>
+        <div class="meta-pill">
+          <strong>5 + 5</strong>
+          <span>Isian &amp; Uraian</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="nav-tabs" aria-label="Menu Evaluasi">
+      <button class="tab-btn active" data-tab="materi">1. Ringkasan Materi</button>
+      <button class="tab-btn" data-tab="pg">2. Evaluasi Pilihan Ganda (20)</button>
+      <button class="tab-btn" data-tab="uraian">3. Isian &amp; Uraian (10)</button>
+      <button class="tab-btn" data-tab="print">4. Cetak Lembar Soal</button>
+    </nav>
+
+    <!-- TAB 1: MATERI -->
+    <section id="panel-materi" class="panel active">
+      <div class="card">
+        <h2>Apa Itu Metamorfosis?</h2>
+        <p>
+          <strong>Metamorfosis</strong> adalah perubahan bentuk tubuh hewan secara bertahap mulai dari menetas hingga menjadi hewan dewasa.
+          Tidak semua hewan mengalami metamorfosis. Ada hewan yang mengalami <strong>metamorfosis sempurna</strong>,
+          <strong>metamorfosis tidak sempurna</strong>, dan <strong>tanpa metamorfosis</strong>.
+        </p>
+
+        <div class="grid-2">
+          <div class="info-box">
+            <h3>Metamorfosis Sempurna (4 Tahap)</h3>
+            <p>Bentuk hewan muda sangat berbeda dengan bentuk dewasanya dan melewati fase kepompong (pupa).</p>
+            <div class="cycle-row">
+              <span class="stage-chip">1. Telur</span><span class="arrow">→</span>
+              <span class="stage-chip">2. Larva</span><span class="arrow">→</span>
+              <span class="stage-chip">3. Pupa</span><span class="arrow">→</span>
+              <span class="stage-chip">4. Imago</span>
+            </div>
+            <p><small><strong>Contoh:</strong> Kupu-kupu (larva = ulat), nyamuk (larva = jentik), lalat (larva = belatung), lebah.</small></p>
+          </div>
+
+          <div class="info-box sky">
+            <h3>Metamorfosis Tidak Sempurna (3 Tahap)</h3>
+            <p>Bentuk hewan muda (nimfa) sudah mirip dengan induknya, hanya lebih kecil dan belum bersayap. Tanpa fase pupa.</p>
+            <div class="cycle-row">
+              <span class="stage-chip">1. Telur</span><span class="arrow">→</span>
+              <span class="stage-chip">2. Nimfa</span><span class="arrow">→</span>
+              <span class="stage-chip">3. Imago</span>
+            </div>
+            <p><small><strong>Contoh:</strong> Belalang, kecoa, capung, jangkrik.</small></p>
+          </div>
+        </div>
+
+        <div class="info-box amber" style="margin-top: 16px;">
+          <h3>Siklus Hidup Katak &amp; Hewan Tanpa Metamorfosis</h3>
+          <ul>
+            <li><strong>Katak:</strong> Telur → Berudu / Kecebong (bernapas dengan insang, hidup di air) → Katak muda berekor → Katak dewasa (bernapas dengan paru-paru dan kulit).</li>
+            <li><strong>Tanpa Metamorfosis:</strong> Anak yang baru menetas/lahir bentuknya sudah sama dengan induknya (hanya bertambah besar). Contoh: <em>ayam, kucing, sapi, kambing, ikan</em>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Diagram Perbandingan Siklus Hidup</h3>
+        <div class="diagram-wrap">
+          <div class="diagram-card">
+            <strong>Kupu-Kupu (Sempurna)</strong>
+            <svg viewBox="0 0 260 200" aria-label="Diagram Metamorfosis Kupu-Kupu">
+              <defs>
+                <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1b7f4b"/>
+                </marker>
+              </defs>
+              <circle cx="130" cy="34" r="22" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+              <text x="130" y="38" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Telur</text>
+              <circle cx="215" cy="100" r="26" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+              <text x="215" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">Larva</text>
+              <text x="215" y="112" text-anchor="middle" font-size="10" fill="#14532d">(Ulat)</text>
+              <circle cx="130" cy="166" r="26" fill="#e0e7ff" stroke="#4338ca" stroke-width="2"/>
+              <text x="130" y="164" text-anchor="middle" font-size="11" font-weight="700" fill="#312e81">Pupa</text>
+              <text x="130" y="177" text-anchor="middle" font-size="9.5" fill="#312e81">(Kepompong)</text>
+              <circle cx="45" cy="100" r="26" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+              <text x="45" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="#831843">Imago</text>
+              <text x="45" y="112" text-anchor="middle" font-size="9.5" fill="#831843">(Dewasa)</text>
+              <path d="M155 42 Q195 55 205 72" fill="none" stroke="#1b7f4b" stroke-width="2.5" marker-end="url(#arr-green)"/>
+              <path d="M205 128 Q190 155 158 164" fill="none" stroke="#1b7f4b" stroke-width="2.5" marker-end="url(#arr-green)"/>
+              <path d="M102 164 Q65 152 52 128" fill="none" stroke="#1b7f4b" stroke-width="2.5" marker-end="url(#arr-green)"/>
+              <path d="M55 72 Q72 48 105 40" fill="none" stroke="#1b7f4b" stroke-width="2.5" marker-end="url(#arr-green)"/>
+            </svg>
+          </div>
+
+          <div class="diagram-card">
+            <strong>Belalang (Tidak Sempurna)</strong>
+            <svg viewBox="0 0 260 200" aria-label="Diagram Metamorfosis Belalang">
+              <defs>
+                <marker id="arr-sky" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+                </marker>
+              </defs>
+              <circle cx="130" cy="40" r="24" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+              <text x="130" y="44" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">Telur</text>
+              <circle cx="205" cy="145" r="30" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+              <text x="205" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#0c4a6e">Nimfa</text>
+              <text x="205" y="157" text-anchor="middle" font-size="9.5" fill="#0c4a6e">(Tanpa Sayap)</text>
+              <circle cx="55" cy="145" r="30" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+              <text x="55" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">Imago</text>
+              <text x="55" y="157" text-anchor="middle" font-size="9.5" fill="#14532d">(Dewasa)</text>
+              <path d="M154 50 Q192 75 202 112" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr-sky)"/>
+              <path d="M172 152 L88 152" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr-sky)"/>
+              <path d="M58 112 Q72 72 104 48" fill="none" stroke="#0284c7" stroke-width="2.5" marker-end="url(#arr-sky)"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PILIHAN GANDA -->
+    <section id="panel-pg" class="panel">
+      <div class="card">
+        <div class="student-bar">
+          <div class="field">
+            <label for="student-name">Nama Siswa</label>
+            <input id="student-name" type="text" placeholder="Contoh: Siti Aminah" />
+          </div>
+          <div class="field">
+            <label for="student-class">Kelas / Absen</label>
+            <input id="student-class" type="text" placeholder="Contoh: III-A / No. 12" />
+          </div>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-head">
+            <span id="progress-label">Terjawab: 0 / 20</span>
+            <span id="progress-pct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="pg-result" class="result-banner">
+        <div id="result-student" style="font-weight: 800;"></div>
+        <div class="score-big">Nilai: <span id="result-score">0</span> / 100</div>
+        <div id="result-detail"></div>
+      </div>
+
+      <div id="pg-list"></div>
+
+      <div class="card">
+        <div class="btn-row">
+          <button id="btn-grade-pg" class="btn btn-primary">Periksa Jawaban &amp; Hitung Skor</button>
+          <button id="btn-shuffle-pg" class="btn btn-accent">Acak Urutan Soal</button>
+          <button id="btn-reset-pg" class="btn btn-secondary">Ulangi Kuis</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: ISIAN & URAIAN -->
+    <section id="panel-uraian" class="panel">
+      <div class="card">
+        <h2>Bagian B: Isian Singkat (5 Soal)</h2>
+        <p>Isilah titik-titik berikut dengan satu kata atau istilah yang paling tepat.</p>
+        <div id="isian-list"></div>
+        <div class="btn-row">
+          <button id="btn-check-isian" class="btn btn-primary">Cek Jawaban Isian</button>
+        </div>
+        <p id="isian-summary" style="font-weight: 800; margin-top: 12px;"></p>
+      </div>
+
+      <div class="card">
+        <h2>Bagian C: Uraian (5 Soal)</h2>
+        <p>Jawablah dengan kalimat yang jelas, lalu bandingkan dengan pedoman jawaban guru.</p>
+        <div id="uraian-list"></div>
+        <div class="btn-row">
+          <button id="btn-toggle-rubric" class="btn btn-accent">Tampilkan / Sembunyikan Pedoman Jawaban</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: CETAK -->
+    <section id="panel-print" class="panel">
+      <div class="card no-print">
+        <h2>Mode Cetak Lembar Evaluasi (A4)</h2>
+        <p>Gunakan mode ini untuk mencetak soal evaluasi kelas 3 untuk dibagikan di kelas atau disimpan sebagai PDF.</p>
+        <label style="display: inline-flex; align-items: center; gap: 8px; font-weight: 700; cursor: pointer;">
+          <input id="toggle-print-key" type="checkbox" />
+          Sertakan Kunci Jawaban &amp; Pedoman Penskoran di halaman cetak
+        </label>
+        <div class="btn-row">
+          <button id="btn-print-now" class="btn btn-primary">Cetak / Simpan sebagai PDF</button>
+        </div>
+      </div>
+
+      <div class="card print-sheet">
+        <div style="text-align: center; border-bottom: 2px solid #1e293b; padding-bottom: 10px; margin-bottom: 14px;">
+          <h2 style="margin: 0; color: #0f172a;">LEMBAR EVALUASI IPAS KELAS III SD</h2>
+          <p style="margin: 4px 0 0;">Tema: Metamorfosis Hewan (Siklus Hidup Makhluk Hidup) • Kurikulum Merdeka</p>
+        </div>
+        <p><strong>Nama:</strong> ____________________________ &nbsp;&nbsp; <strong>Kelas:</strong> _________ &nbsp;&nbsp; <strong>Tanggal:</strong> ______________</p>
+
+        <h3>Bagian A. Pilihan Ganda (Pilih A, B, C, atau D yang paling tepat!)</h3>
+        <div id="print-pg"></div>
+
+        <h3>Bagian B. Isian Singkat</h3>
+        <div id="print-isian"></div>
+
+        <h3>Bagian C. Uraian</h3>
+        <div id="print-uraian"></div>
+
+        <div id="print-answer-key-wrap" class="answer-key-section hidden">
+          <h3>Kunci Jawaban &amp; Pedoman Guru</h3>
+          <div id="print-answer-key"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
